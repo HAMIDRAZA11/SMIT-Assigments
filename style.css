@@ -1,0 +1,29 @@
+body    {
+    background-color: rgb(0, 0, 0);
+}
+
+button   {
+    font-size: 19px;
+    padding: 6px;
+ background-color: rgb(194, 40, 40);
+ color: rgb(243, 241, 241);
+ font-weight: bold;
+}
+p    {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+h1    {
+    font-size: 40px;
+color: rgb(194, 4, 4);
+}
+h3     {
+    color: rgb(194, 40, 40);
+font-weight: bold;
+font-size: 30px;
+}
+button   {
+    color: white;
+}
